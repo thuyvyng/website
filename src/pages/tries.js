@@ -4,6 +4,7 @@ import Cat from "../photos/cat.jpg";
 import Cherry from "../photos/cherry.JPG";
 import Bag from "../photos/beadedbag.jpeg";
 import Scrunchie from "../photos/scrunchie.jpeg";
+import Bow from "../photos/bownecklace.jpeg";
 
 export default function Tries() {
   return (
@@ -55,6 +56,17 @@ export default function Tries() {
                 <Card.Subtitle>feat Adrienne</Card.Subtitle>
 
                 <Card.Link href="https://www.youtube.com/watch?v=ucLVhRLQjng">
+                  tutorial
+                </Card.Link>
+              </Card.Body>
+            </Card>
+          </Col>
+          <Col>
+            <Card>
+              <Card.Img src={Bow} />
+              <Card.Body>
+                <Card.Title>Beaded Bow Necklace</Card.Title>
+                <Card.Link href="https://www.tiktok.com/@beadworld/video/7328479104703991071">
                   tutorial
                 </Card.Link>
               </Card.Body>
