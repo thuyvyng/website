@@ -10,7 +10,7 @@ export default function Footer() {
       <Row>
         <Col xs={4}>
           <h3> Thuy-Vy Nguyen</h3>
-          <p> software dev @ oracle cloud; based in seattle, wa</p>
+          <p> software dev @ disney; based in seattle, wa</p>
         </Col>
 
         <Col>

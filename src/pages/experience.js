@@ -14,17 +14,17 @@ export default function Experience() {
         <Row>
           <Col>
             <Card>
-              <h2> Oracle</h2>
+              <h2> Disney</h2>
               <h2> TAHMO</h2>
               <h2> Data Interaction & Visualization Lab</h2>
               <h2> ideas42</h2>
               <p>
-                i'm currently a software developer at oracle cloud on the ohai
-                owls team. i started at oracle in 2020 as an intern on the
-                shepherd deployment automation team; and joined full time the
-                next year. for my intern project, i created sheepdog: a slack
-                notification system that notify users on their deployment
-                updates.
+                i'm currently a software developer at disney. previous i was at
+                oracle cloud on the ohai owls team. i started at oracle in 2020
+                as an intern on the shepherd deployment automation team; and
+                joined full time the next year. for my intern project, i created
+                sheepdog: a slack notification system that notify users on their
+                deployment updates.
               </p>
 
               <p>

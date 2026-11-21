@@ -33,7 +33,7 @@ export default function TitlePage() {
                   }}
                 >
                   {" "}
-                  @ oracle
+                  @ disney
                 </span>
                 . interested in creating and doing cool and silly things.
                 <br></br> learn more about them and me here!
